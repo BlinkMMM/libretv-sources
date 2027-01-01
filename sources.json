@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2027-01-01 07:51 UTC 实测）",
+  "name": "LibreTV 自动源列表（2027-01-01 07:54 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -338,6 +338,11 @@
       "isAdult": true
     },
     {
+      "name": "小鸡",
+      "url": "https://api.xiaojizy.live/provide/vod/",
+      "isAdult": true
+    },
+    {
       "name": "黄色仓库",
       "url": "https://hsckzy888.com/api.php/provide/vod",
       "isAdult": true
@@ -345,11 +350,6 @@
     {
       "name": "黄色仓库",
       "url": "https://hsckzy.xyz/api.php/provide/vod",
-      "isAdult": true
-    },
-    {
-      "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod/",
       "isAdult": true
     }
   ],
